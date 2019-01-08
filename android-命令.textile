@@ -1,9 +1,12 @@
 android jni debug
 
 export LD_LIBRARY_PATH=/data/local/
+
 dalvikvm -verbose:jni -cp classes.dex:classes2.dex:classes3.dex:classes4.dex:classes5.dex:classes6.dex:classes7.dex:classes8.dex:classes9.dex:Hello.dex Hello   123
 
 dalvikvm -cp classes.dex:classes2.dex:classes3.dex:classes4.dex:classes5.dex:classes6.dex:classes7.dex:classes8.dex:classes9.dex:Hello.dex Hello   123
+
+IDA
 单步步入（F7）  遇到函数，将进入函数代码内部
 单步步过（F8）  执行下一条指令
 运行到光标处（F4）   
