@@ -5,3 +5,5 @@
 [Ubuntu16.04编译android6.0源代码](https://blog.csdn.net/ztguang/article/details/52853397)
 
 [Android逆向学习---静态分析反调试apk](https://blog.csdn.net/nancyfh/article/details/81196070)
+
+[IDA调试.init_array和JNI_OnLoad，jnionload](http://www.bkjia.com/Androidjc/1043018.html)
